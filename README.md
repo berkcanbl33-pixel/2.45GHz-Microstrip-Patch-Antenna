@@ -70,10 +70,33 @@ Antenna gain, radiation efficiency, and radiation patterns have not yet been eva
 - Evaluate radiation efficiency.
 - Investigate further geometry optimization.
 - Consider PCB fabrication and VNA measurements.
+## Simulation Gallery
+
+The following screenshots document the antenna design and the preliminary CST optimization process.
+
+### 1. Reference Antenna — S11
+![Reference antenna S11 result](01_Referans_Anten_S11.png)
+
+### 2. Optimization 1 — Patch Length Adjustment
+![Optimization 1 S11 result](02_Optimizasyon1_S11.png)
+
+### 3. Optimization 2 — Inset Feed
+![Optimization 2 S11 result](03_Optimizasyon2_S11.png)
+
+### 4. Optimization 3 — Optimized S11
+![Optimization 3 minimum S11](04_Optimizasyon3_S11_Minimum.png)
+
+### 5. Optimization 3 — Impedance Bandwidth
+![Minus 10 dB impedance bandwidth](05_Optimizasyon3_10dB_Bant_Genisligi.png)
+
+### 6. Inset Feed Geometry
+![Inset feed antenna geometry in CST](06_Inset_Feed_Geometrisi_Optimizasyon2.png)
+
+**Note:** These figures represent preliminary numerical simulations. Mesh-independence and experimental validation have not yet been completed.
 
 ## Project Files
 
-CST models, antenna geometry screenshots, S11 plots, and the technical report will be added to this repository after review.
+Simulation screenshots, S11 plots, and antenna geometry images are available in this repository. CST project files and the technical report will be added after review.
 
 ## Author
 
